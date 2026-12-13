@@ -1,0 +1,501 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3DD11EF90ED0F04082090F88 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6127661116711D56D5615A6C /* Localizable.xcstrings */; };
+		40CA6D222FD60C5280C02658 /* AuthenticationServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 82C5AC563051679F70680639 /* AuthenticationServices.framework */; };
+		48C481AB8BA316A2C0027047 /* DirectEntryEnrollment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76BD9326E44B1B30E2FC28DA /* DirectEntryEnrollment.swift */; };
+		4BD1F5F139D107C197C0AE69 /* DirectEntryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CA0AE77DDBB31CF86520EAC /* DirectEntryApp.swift */; };
+		555547082E2210F2FF15A8C6 /* CredentialProviderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCD9EE778496333B7ABAB900 /* CredentialProviderViewController.swift */; };
+		61BCAB039A0D2AD761ADA480 /* DirectEntryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = C031DF8E058CA2F86AA7B2AE /* DirectEntryProtocol.swift */; };
+		B5595DAEA297C0A5A3506AA3 /* DirectEntrySession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CE22C9DD12381191DA2AA29 /* DirectEntrySession.swift */; };
+		E9266C0228F15EC97D33438C /* AutofillProvider.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = ADAB88E599A26AD3A01B37ED /* AutofillProvider.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		79A82EAE00A5EC93F487C49B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 189FA4F87215A02EB3A6771B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 582F08573099EAF39CBBEBB9;
+			remoteInfo = AutofillProvider;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E83570570E72172636FD53C4 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E9266C0228F15EC97D33438C /* AutofillProvider.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0CA0AE77DDBB31CF86520EAC /* DirectEntryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectEntryApp.swift; sourceTree = "<group>"; };
+		1CBB7CC72F0855ACA592AB9F /* DirectEntry.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DirectEntry.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2CE22C9DD12381191DA2AA29 /* DirectEntrySession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectEntrySession.swift; sourceTree = "<group>"; };
+		3C0B1D34B0AADF982C703D37 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		6127661116711D56D5615A6C /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		73FA7A8B6B023B01055867A1 /* DirectEntry.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DirectEntry.entitlements; sourceTree = "<group>"; };
+		76BD9326E44B1B30E2FC28DA /* DirectEntryEnrollment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectEntryEnrollment.swift; sourceTree = "<group>"; };
+		82C5AC563051679F70680639 /* AuthenticationServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AuthenticationServices.framework; path = System/Library/Frameworks/AuthenticationServices.framework; sourceTree = SDKROOT; };
+		ADAB88E599A26AD3A01B37ED /* AutofillProvider.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = AutofillProvider.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BCD9EE778496333B7ABAB900 /* CredentialProviderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CredentialProviderViewController.swift; sourceTree = "<group>"; };
+		C031DF8E058CA2F86AA7B2AE /* DirectEntryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectEntryProtocol.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		98BD8278F633B2843C833A0C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40CA6D222FD60C5280C02658 /* AuthenticationServices.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		207694142743955CF8C8E716 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				C031DF8E058CA2F86AA7B2AE /* DirectEntryProtocol.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		4392C21B22786AAAE5693C7D /* App */ = {
+			isa = PBXGroup;
+			children = (
+				73FA7A8B6B023B01055867A1 /* DirectEntry.entitlements */,
+				0CA0AE77DDBB31CF86520EAC /* DirectEntryApp.swift */,
+				3C0B1D34B0AADF982C703D37 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		5D874E6A7A9407BDDD8DF86B = {
+			isa = PBXGroup;
+			children = (
+				4392C21B22786AAAE5693C7D /* App */,
+				9D97CD536A8CF24674427469 /* Extension */,
+				207694142743955CF8C8E716 /* Shared */,
+				C4570E2A5FC087CB9C88A7E5 /* Frameworks */,
+				D2D483ED05A35F1ABC68F809 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9D97CD536A8CF24674427469 /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				BCD9EE778496333B7ABAB900 /* CredentialProviderViewController.swift */,
+				76BD9326E44B1B30E2FC28DA /* DirectEntryEnrollment.swift */,
+				2CE22C9DD12381191DA2AA29 /* DirectEntrySession.swift */,
+				6127661116711D56D5615A6C /* Localizable.xcstrings */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		C4570E2A5FC087CB9C88A7E5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				82C5AC563051679F70680639 /* AuthenticationServices.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D2D483ED05A35F1ABC68F809 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ADAB88E599A26AD3A01B37ED /* AutofillProvider.appex */,
+				1CBB7CC72F0855ACA592AB9F /* DirectEntry.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4803133068CE24BF3FC205A6 /* DirectEntry */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FEF23D896C13080068F3C1FB /* Build configuration list for PBXNativeTarget "DirectEntry" */;
+			buildPhases = (
+				8E104FCE3598DDA8E766C172 /* Sources */,
+				E83570570E72172636FD53C4 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4F9718B5ECAFFF1758970843 /* PBXTargetDependency */,
+			);
+			name = DirectEntry;
+			packageProductDependencies = (
+			);
+			productName = DirectEntry;
+			productReference = 1CBB7CC72F0855ACA592AB9F /* DirectEntry.app */;
+			productType = "com.apple.product-type.application";
+		};
+		582F08573099EAF39CBBEBB9 /* AutofillProvider */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 16BBFEBDA529CADD7F75B437 /* Build configuration list for PBXNativeTarget "AutofillProvider" */;
+			buildPhases = (
+				C5BA6E2A4395FC3D0633000D /* Sources */,
+				0325B2323020B5C129589408 /* Resources */,
+				98BD8278F633B2843C833A0C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AutofillProvider;
+			packageProductDependencies = (
+			);
+			productName = AutofillProvider;
+			productReference = ADAB88E599A26AD3A01B37ED /* AutofillProvider.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		189FA4F87215A02EB3A6771B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					4803133068CE24BF3FC205A6 = {
+						ProvisioningStyle = Automatic;
+					};
+					582F08573099EAF39CBBEBB9 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3A91EA90599F8AB76431DC78 /* Build configuration list for PBXProject "BellTeamDirectEntry" */;
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				ja,
+			);
+			mainGroup = 5D874E6A7A9407BDDD8DF86B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D2D483ED05A35F1ABC68F809 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4803133068CE24BF3FC205A6 /* DirectEntry */,
+				582F08573099EAF39CBBEBB9 /* AutofillProvider */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0325B2323020B5C129589408 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3DD11EF90ED0F04082090F88 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8E104FCE3598DDA8E766C172 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4BD1F5F139D107C197C0AE69 /* DirectEntryApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C5BA6E2A4395FC3D0633000D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				555547082E2210F2FF15A8C6 /* CredentialProviderViewController.swift in Sources */,
+				48C481AB8BA316A2C0027047 /* DirectEntryEnrollment.swift in Sources */,
+				61BCAB039A0D2AD761ADA480 /* DirectEntryProtocol.swift in Sources */,
+				B5595DAEA297C0A5A3506AA3 /* DirectEntrySession.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4F9718B5ECAFFF1758970843 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 582F08573099EAF39CBBEBB9 /* AutofillProvider */;
+			targetProxy = 79A82EAE00A5EC93F487C49B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0A5856D2544720FCBAF44E01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Extension/AutofillProvider.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "Extension/AutofillProvider-Mac.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Extension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DIRECT_ENTRY_APP_BUNDLE_IDENTIFIER).AutofillProvider";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		25076C5972999FC344DF68D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				"ARCHS[sdk=macosx*]" = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
+				DIRECT_ENTRY_APP_BUNDLE_IDENTIFIER = dev.kitepon.bellteam.directentry;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				"TARGETED_DEVICE_FAMILY[sdk=macosx*]" = 6;
+			};
+			name = Debug;
+		};
+		67A5B30BF023EEFA5B3FF145 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Extension/AutofillProvider.entitlements;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "Extension/AutofillProvider-Mac.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Extension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DIRECT_ENTRY_APP_BUNDLE_IDENTIFIER).AutofillProvider";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7B6C38ACCF8307DAF36B9238 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/DirectEntry.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DIRECT_ENTRY_APP_BUNDLE_IDENTIFIER)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C0A8D9C42E03A7363034A22D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/DirectEntry.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				"ENABLE_HARDENED_RUNTIME[sdk=macosx*]" = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(DIRECT_ENTRY_APP_BUNDLE_IDENTIFIER)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C8E27AF032B70F89C1C37D05 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				"ARCHS[sdk=macosx*]" = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
+				DIRECT_ENTRY_APP_BUNDLE_IDENTIFIER = dev.kitepon.bellteam.directentry;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				"TARGETED_DEVICE_FAMILY[sdk=macosx*]" = 6;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		16BBFEBDA529CADD7F75B437 /* Build configuration list for PBXNativeTarget "AutofillProvider" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				67A5B30BF023EEFA5B3FF145 /* Debug */,
+				0A5856D2544720FCBAF44E01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3A91EA90599F8AB76431DC78 /* Build configuration list for PBXProject "BellTeamDirectEntry" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25076C5972999FC344DF68D9 /* Debug */,
+				C8E27AF032B70F89C1C37D05 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FEF23D896C13080068F3C1FB /* Build configuration list for PBXNativeTarget "DirectEntry" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7B6C38ACCF8307DAF36B9238 /* Debug */,
+				C0A8D9C42E03A7363034A22D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 189FA4F87215A02EB3A6771B /* Project object */;
+}
