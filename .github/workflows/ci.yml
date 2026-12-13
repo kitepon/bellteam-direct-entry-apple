@@ -25,8 +25,8 @@ jobs:
             echo "code=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          # Docs, images and the license alone skip the Swift step and finish green.
-          if echo "$CHANGED" | grep -qvE '\.(md|txt|png|jpe?g|gif|svg|webp)$|^LICENSE$|^docs/'; then
+          # Markdown/text, images and the license alone skip the Swift step and finish green.
+          if echo "$CHANGED" | grep -qvE '\.(md|txt|png|jpe?g|gif|svg|webp)$|^LICENSE$'; then
             echo "code=true" >> "$GITHUB_OUTPUT"
           else
             echo "code=false" >> "$GITHUB_OUTPUT"
