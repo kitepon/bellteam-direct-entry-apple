@@ -1,0 +1,39 @@
+name: PR Check
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check if code changed
+        id: diff
+        shell: bash
+        run: |
+          BASE="origin/${{ github.base_ref }}"
+          CHANGED=$(git diff --name-only "$BASE"...HEAD)
+          if [ -z "$CHANGED" ]; then
+            echo "code=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # Docs, images and the license alone skip the Swift step and finish green.
+          if echo "$CHANGED" | grep -qvE '\.(md|txt|png|jpe?g|gif|svg|webp)$|^LICENSE$|^docs/'; then
+            echo "code=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "code=false" >> "$GITHUB_OUTPUT"
+            echo "Docs/assets-only change; skipping the Swift check."
+          fi
+
+      # The repo has no unit-test suite (the interop script needs a private BellTeam checkout), so the gate is a typecheck of the protocol and its interop client; a single swiftc invocation.
+      - name: Typecheck protocol and interop client
+        if: steps.diff.outputs.code == 'true'
+        run: swiftc -typecheck Shared/DirectEntryProtocol.swift scripts/interop/main.swift
